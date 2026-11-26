@@ -17,7 +17,7 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             UserSeeder::class,
-            CommentSeeder::class
+            TaskSeeder::class
         ]);
         // User::factory(10)->create();
 
